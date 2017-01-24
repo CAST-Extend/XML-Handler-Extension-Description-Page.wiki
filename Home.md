@@ -37,7 +37,7 @@ The following table gives the list of CAST AIP configurations where the Extensi
 | 8.0   | Yes   | Current version (V1.0.0)   |
 | 7.3.x  | Yes   | Current version (V1.0.0)   |
 | Quality Rules   | No   | 
- 
+
 ## 2.2 Other Technology Compatibility
 No additional information is available
 
